@@ -386,6 +386,21 @@
         { "source": "appstore_release", "url": "https://apps.apple.com/kr/app/%ED%94%8C%EB%A7%81-%EC%97%AC%EC%84%B1%ED%96%A5-ai-%EC%B1%84%ED%8C%85-%EC%98%A4%EB%94%94%EC%98%A4%EB%93%9C%EB%9D%BC%EB%A7%88/id1497832962?uo=4" }
       ],
       "detected_on": "2026-11-20"
+    },
+    {
+      "id": "zeta-2026-11-27-creation-upgrade",
+      "competitor_id": "zeta",
+      "type": "update",
+      "title": "제타 Android 3.53.9 — 제작 기능 추가 업그레이드",
+      "summary": "제타가 안드로이드 3.53.9 릴리스 노트에서 캐릭터/플롯 '제작 기능'을 추가로 업그레이드하고 버그를 수정했다고 안내. 노트가 유저 제작 '아포칼립스' 플롯을 예시로 들며 UGC 품질을 강조 — 구체 변경점은 명시되지 않았으나, 크리에이터 제작 편의를 계속 밀어 UGC 공급을 늘리는 기존 흐름의 연장선으로 보인다.",
+      "starts_on": "2026-11-27",
+      "ends_on": null,
+      "signals": ["제작 기능 강화", "UGC 드라이브 지속", "구체 변경점 미상"],
+      "confidence": "medium",
+      "evidence": [
+        { "source": "play_release", "url": "https://play.google.com/store/apps/details?id=com.scatterlab.messenger&hl=ko&gl=KR" }
+      ],
+      "detected_on": "2026-11-29"
     }
   ]
 }
