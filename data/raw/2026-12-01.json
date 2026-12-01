@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-01",
+  "collected_at": "2026-12-01T00:04:19.330Z",
+  "items": [
+    {
+      "competitor_id": "zeta",
+      "source": "play_release",
+      "external_id": "v3.53.23",
+      "title": "Android 3.53.23 업데이트",
+      "body": "방금 전까지 평온했던 일상이 일촉즉발의 위기상황이 된다면? '에피소드' 기능이 새로 나왔습니다. 플롯 하나가 시트콤이 될지 대하드라마가 될지… 그나저나 제 인생도 이지 모드면 좋겠지만… 어렵다면 제타에서라도… ㅎㅎ… *로또를 구매하며*",
+      "url": "https://play.google.com/store/apps/details?id=com.scatterlab.messenger&hl=ko&gl=KR",
+      "published_at": "2026-11-30",
+      "competitor_name": "제타",
+      "fetched_at": "2026-12-01T00:04:19.330Z",
+      "fingerprint": "9a21319c62128c6f"
+    },
+    {
+      "competitor_id": "crack",
+      "source": "play_release",
+      "external_id": "v2.2.7",
+      "title": "Android 2.2.7 업데이트",
+      "body": "[크랙 업데이트 안내]\n\n- 소소한 버그를 개선했어요.\n\n감사합니다.",
+      "url": "https://play.google.com/store/apps/details?id=com.wrtn.character&hl=ko&gl=KR",
+      "published_at": "2026-11-23",
+      "competitor_name": "크랙",
+      "fetched_at": "2026-12-01T00:04:19.330Z",
+      "fingerprint": "5fe51188d1377930"
+    },
+    {
+      "competitor_id": "babechat",
+      "source": "appstore_release",
+      "external_id": "v0.1.24",
+      "title": "iOS 0.1.24 업데이트",
+      "body": "안정성을 개선하고 버그를 수정했습니다.",
+      "url": "https://apps.apple.com/kr/app/%EB%B2%A0%EC%9D%B4%EB%B9%84%EC%B1%97-babechat-%ED%95%9C%EA%B3%84-%EC%97%86%EB%8A%94-ai-%EC%B1%84%ED%8C%85/id6740225767?uo=4",
+      "published_at": "2026-11-30",
+      "competitor_name": "베이비챗",
+      "fetched_at": "2026-12-01T00:04:19.330Z",
+      "fingerprint": "833de6c62a216eef"
+    },
+    {
+      "competitor_id": "babechat",
+      "source": "play_release",
+      "external_id": "v0.1.23",
+      "title": "Android 0.1.23 업데이트",
+      "body": "• 미국 지역 서비스를 지원합니다.\n• 알림이 간헐적으로 도착하지 않던 문제를 개선했습니다.\n• 앱 안정성과 화면 로딩을 개선했습니다.",
+      "url": "https://play.google.com/store/apps/details?id=ai.babechat.app&hl=ko&gl=KR",
+      "published_at": "2026-11-27",
+      "competitor_name": "베이비챗",
+      "fetched_at": "2026-12-01T00:04:19.330Z",
+      "fingerprint": "da4447b40523e0f4"
+    },
+    {
+      "competitor_id": "bagelchat",
+      "source": "play_release",
+      "external_id": "v1.0.12",
+      "title": "Android 1.0.12 업데이트",
+      "body": "소소한 버그를 고치고 사용성을 개선했어요",
+      "url": "https://play.google.com/store/apps/details?id=com.konrev.bagelchat&hl=ko&gl=KR",
+      "published_at": "2026-11-30",
+      "competitor_name": "베이글챗",
+      "fetched_at": "2026-12-01T00:04:19.330Z",
+      "fingerprint": "66f8984801570724"
+    },
+    {
+      "competitor_id": "pling",
+      "source": "play_release",
+      "external_id": "v3.5.2",
+      "title": "Android 3.5.2 업데이트",
+      "body": "열심히 준비한 새로운 버전이 찾아왔어요.\n더 새로워진 플링을 만나보세요!\n\n[새로운 기능]\n· 크리에이터 채널 개편 : 내 최애 크리에이터의 모든 작품을 한번에 만나보세요.\n· 후원하기 : 마음에 든 작품엔 플링으로 응원의 마음을 전해보세요.\n· 공식 인증 배지 : 공식 크리에이터는 인증 배지로 바로 알아볼 수 있어요.\n· 검색 · 팔로잉 개편 : 크리에이터를 플레이챗 · 보이스 · 성우로 나눠 더 빠르게 찾을 수 있어요.\n· 내 채널 자동 생성 : 플레이챗 작품을 공개하는 순간 나만의 채널이 생겨요. 팔로워를 모으고 후원도 받아보세요.\n\n멈추지 않는 업데이트, 가장 로맨틱한 플레이, 플링.",
+      "url": "https://play.google.com/store/apps/details?id=com.plingcast.app&hl=ko&gl=KR",
+      "published_at": "2026-11-30",
+      "competitor_name": "플링",
+      "fetched_at": "2026-12-01T00:04:19.330Z",
+      "fingerprint": "143f292402f71964"
+    },
+    {
+      "competitor_id": "loveydovey",
+      "source": "appstore_release",
+      "external_id": "v1.7.0",
+      "title": "iOS 1.7.0 업데이트",
+      "body": "소소한 버그 수정 및 사용성 개선",
+      "url": "https://apps.apple.com/kr/app/%EB%9F%AC%EB%B9%84%EB%8D%94%EB%B9%84-ai-%EC%BA%90%EB%A6%AD%ED%84%B0-%EC%B1%84%ED%8C%85/id6468766519?uo=4",
+      "published_at": "2026-11-29",
+      "competitor_name": "러비더비",
+      "fetched_at": "2026-12-01T00:04:19.330Z",
+      "fingerprint": "38520c024c638df1"
+    }
+  ],
+  "errors": [
+    {
+      "competitor_id": "zeta",
+      "collector": "appstore",
+      "error": "App Store에서 id=1619030760 를 찾지 못함"
+    },
+    {
+      "competitor_id": "zeta",
+      "collector": "appstore_iap",
+      "error": "HTTP 404 https://apps.apple.com/kr/app/id1619030760"
+    },
+    {
+      "competitor_id": "crack",
+      "collector": "appstore_iap",
+      "error": "앱 상세 페이지에서 인앱 상품 목록을 찾지 못함"
+    },
+    {
+      "competitor_id": "babechat",
+      "collector": "appstore_iap",
+      "error": "앱 상세 페이지에서 인앱 상품 목록을 찾지 못함"
+    },
+    {
+      "competitor_id": "bagelchat",
+      "collector": "appstore_iap",
+      "error": "앱 상세 페이지에서 인앱 상품 목록을 찾지 못함"
+    },
+    {
+      "competitor_id": "pling",
+      "collector": "appstore_iap",
+      "error": "앱 상세 페이지에서 인앱 상품 목록을 찾지 못함"
+    },
+    {
+      "competitor_id": "loveydovey",
+      "collector": "appstore_iap",
+      "error": "앱 상세 페이지에서 인앱 상품 목록을 찾지 못함"
+    }
+  ]
+}

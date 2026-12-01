@@ -361,13 +361,14 @@
       "competitor_id": "bagelchat",
       "type": "update",
       "title": "베이글챗 iOS 1.0.12 — 태블릿 지원·즐겨찾기·채팅방 복사",
-      "summary": "베이글챗이 iOS 1.0.12에서 홈/채팅방 디자인 개편, 태블릿(분할 화면) 지원, 채팅방 즐겨찾기 고정(최대 20개), 추천 답변 자동 받기, 특정 메시지 지점까지 채팅방 복사해 분기 전개, 대화 중 이미지(에셋) 숨기기를 추가했다. 버그 수정 수준이 아니라 멀티 디바이스 지원과 대화 UX 편의 기능을 한 번에 넓힌 업데이트로, 아직 초기(1.0.x) 앱이 사용성·리텐션 기능을 빠르게 채워가는 단계로 보인다.",
+      "summary": "베이글챗이 iOS 1.0.12에서 홈/채팅방 디자인 개편, 태블릿(분할 화면) 지원, 채팅방 즐겨찾기 고정(최대 20개), 추천 답변 자동 받기, 특정 메시지 지점까지 채팅방 복사해 분기 전개, 대화 중 이미지(에셋) 숨기기를 추가했다. 버그 수정 수준이 아니라 멀티 디바이스 지원과 대화 UX 편의 기능을 한 번에 넓힌 업데이트로, 아직 초기(1.0.x) 앱이 사용성·리텐션 기능을 빠르게 채워가는 단계로 보인다. 12/1 안드로이드 1.0.12('소소한 버그 수정·사용성 개선'으로만 표기)가 올라와 양대 스토어 롤아웃이 확인됐다.",
       "starts_on": "2026-11-17",
       "ends_on": null,
       "signals": ["태블릿/멀티디바이스 지원", "채팅방 복사(분기)", "즐겨찾기", "추천답변 자동화"],
       "confidence": "high",
       "evidence": [
-        { "source": "appstore_release", "url": "https://apps.apple.com/kr/app/%EB%B2%A0%EC%9D%B4%EA%B8%80%EC%B1%97-ai-%EC%BA%90%EB%A6%AD%ED%84%B0-%EC%B1%84%ED%8C%85/id6749137461?uo=4" }
+        { "source": "appstore_release", "url": "https://apps.apple.com/kr/app/%EB%B2%A0%EC%9D%B4%EA%B8%80%EC%B1%97-ai-%EC%BA%90%EB%A6%AD%ED%84%B0-%EC%B1%84%ED%8C%85/id6749137461?uo=4" },
+        { "source": "play_release", "url": "https://play.google.com/store/apps/details?id=com.konrev.bagelchat&hl=ko&gl=KR" }
       ],
       "detected_on": "2026-11-19"
     },
@@ -401,6 +402,36 @@
         { "source": "play_release", "url": "https://play.google.com/store/apps/details?id=com.scatterlab.messenger&hl=ko&gl=KR" }
       ],
       "detected_on": "2026-11-29"
+    },
+    {
+      "id": "zeta-2026-11-30-episode",
+      "competitor_id": "zeta",
+      "type": "update",
+      "title": "제타 '에피소드' 기능 출시 (Android 3.53.23)",
+      "summary": "제타가 안드로이드 3.53.23 릴리스 노트에서 '에피소드' 기능을 새로 출시했다고 알렸다('플롯 하나가 시트콤이 될지 대하드라마가 될지'). 기존 플롯(스토리) 위에 회차형으로 이야기를 이어가게 하는 신규 콘텐츠 시스템으로 보이며, 11/27 제작 기능 업그레이드에 이어 캐릭터/플롯 중심 UGC·체류 강화 흐름의 연장선이다. 기능 출시 자체는 릴리스 노트에 명시(사실)이나 '에피소드'의 구체 작동 방식은 문구 기반 해석이라 상세는 추정.",
+      "starts_on": "2026-11-30",
+      "ends_on": null,
+      "signals": ["에피소드(회차형 스토리)", "플롯 확장", "UGC/체류 강화", "상세 추정"],
+      "confidence": "medium",
+      "evidence": [
+        { "source": "play_release", "url": "https://play.google.com/store/apps/details?id=com.scatterlab.messenger&hl=ko&gl=KR" }
+      ],
+      "detected_on": "2026-12-01"
+    },
+    {
+      "id": "babechat-2026-11-27-us-region",
+      "competitor_id": "babechat",
+      "type": "update",
+      "title": "베이비챗 미국 지역 서비스 지원 (Android 0.1.23)",
+      "summary": "베이비챗이 안드로이드 0.1.23 릴리스 노트에서 '미국 지역 서비스를 지원합니다'라고 밝혀 미국 시장 진출을 시작했다(그 외 알림 누락·안정성 개선). 베타(0.1.x) 단계임에도 해외로 나가는 구성으로, 베이글챗의 영어 서비스 개시와 같은 글로벌 선점 흐름에 합류한 신호다. 지역 지원은 사실, 실제 현지화·과금 구성 등 세부는 미확인.",
+      "starts_on": "2026-11-27",
+      "ends_on": null,
+      "signals": ["미국 시장 진출", "글로벌 확장", "베타 단계 해외 전개"],
+      "confidence": "high",
+      "evidence": [
+        { "source": "play_release", "url": "https://play.google.com/store/apps/details?id=ai.babechat.app&hl=ko&gl=KR" }
+      ],
+      "detected_on": "2026-12-01"
     }
   ]
 }
