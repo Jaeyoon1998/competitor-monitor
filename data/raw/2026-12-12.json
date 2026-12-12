@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-12",
+  "collected_at": "2026-12-12T00:03:27.007Z",
+  "items": [
+    {
+      "competitor_id": "zeta",
+      "source": "appstore_release",
+      "external_id": "v3.53.23",
+      "title": "iOS 3.53.23 업데이트",
+      "body": "방금 전까지 평온했던 일상이 일촉즉발의 위기상황이 된다면? '에피소드' 기능이 새로 나왔습니다. 플롯 하나가 시트콤이 될지 대하드라마가 될지… 그나저나 제 인생도 이지 모드면 좋겠지만… 어렵다면 제타에서라도… ㅎㅎ… *로또를 구매하며*",
+      "url": "https://apps.apple.com/kr/app/%EC%A0%9C%ED%83%80-zeta-ai-%EC%8A%A4%ED%86%A0%EB%A6%AC-%EC%B1%84%ED%8C%85/id1619030760?uo=4",
+      "published_at": "2026-12-11",
+      "competitor_name": "제타",
+      "fetched_at": "2026-12-12T00:03:27.007Z",
+      "fingerprint": "054fb97339577f6c"
+    },
+    {
+      "competitor_id": "babechat",
+      "source": "appstore_release",
+      "external_id": "v0.1.25",
+      "title": "iOS 0.1.25 업데이트",
+      "body": "안정성을 개선하고 버그를 수정했습니다.",
+      "url": "https://apps.apple.com/kr/app/%EB%B2%A0%EC%9D%B4%EB%B9%84%EC%B1%97-babechat-%ED%95%9C%EA%B3%84-%EC%97%86%EB%8A%94-ai-%EC%B1%84%ED%8C%85/id6740225767?uo=4",
+      "published_at": "2026-12-11",
+      "competitor_name": "베이비챗",
+      "fetched_at": "2026-12-12T00:03:27.007Z",
+      "fingerprint": "aa99566fa2cab5c5"
+    }
+  ],
+  "errors": [
+    {
+      "competitor_id": "zeta",
+      "collector": "appstore_iap",
+      "error": "앱 상세 페이지에서 인앱 상품 목록을 찾지 못함"
+    },
+    {
+      "competitor_id": "crack",
+      "collector": "appstore_iap",
+      "error": "앱 상세 페이지에서 인앱 상품 목록을 찾지 못함"
+    },
+    {
+      "competitor_id": "babechat",
+      "collector": "appstore_iap",
+      "error": "앱 상세 페이지에서 인앱 상품 목록을 찾지 못함"
+    },
+    {
+      "competitor_id": "bagelchat",
+      "collector": "appstore_iap",
+      "error": "앱 상세 페이지에서 인앱 상품 목록을 찾지 못함"
+    },
+    {
+      "competitor_id": "pling",
+      "collector": "appstore_iap",
+      "error": "앱 상세 페이지에서 인앱 상품 목록을 찾지 못함"
+    },
+    {
+      "competitor_id": "loveydovey",
+      "collector": "appstore_iap",
+      "error": "앱 상세 페이지에서 인앱 상품 목록을 찾지 못함"
+    }
+  ]
+}

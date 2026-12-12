@@ -408,13 +408,14 @@
       "competitor_id": "zeta",
       "type": "update",
       "title": "제타 '에피소드' 기능 출시 (Android 3.53.23)",
-      "summary": "제타가 안드로이드 3.53.23 릴리스 노트에서 '에피소드' 기능을 새로 출시했다고 알렸다('플롯 하나가 시트콤이 될지 대하드라마가 될지'). 기존 플롯(스토리) 위에 회차형으로 이야기를 이어가게 하는 신규 콘텐츠 시스템으로 보이며, 11/27 제작 기능 업그레이드에 이어 캐릭터/플롯 중심 UGC·체류 강화 흐름의 연장선이다. 기능 출시 자체는 릴리스 노트에 명시(사실)이나 '에피소드'의 구체 작동 방식은 문구 기반 해석이라 상세는 추정.",
+      "summary": "제타가 안드로이드 3.53.23 릴리스 노트에서 '에피소드' 기능을 새로 출시했다고 알렸다('플롯 하나가 시트콤이 될지 대하드라마가 될지'). 기존 플롯(스토리) 위에 회차형으로 이야기를 이어가게 하는 신규 콘텐츠 시스템으로 보이며, 11/27 제작 기능 업그레이드에 이어 캐릭터/플롯 중심 UGC·체류 강화 흐름의 연장선이다. 기능 출시 자체는 릴리스 노트에 명시(사실)이나 '에피소드'의 구체 작동 방식은 문구 기반 해석이라 상세는 추정. 12/11 iOS 3.53.23에도 동일 '에피소드' 출시 문구가 올라와 양대 스토어 롤아웃이 확인됐다.",
       "starts_on": "2026-11-30",
       "ends_on": null,
-      "signals": ["에피소드(회차형 스토리)", "플롯 확장", "UGC/체류 강화", "상세 추정"],
+      "signals": ["에피소드(회차형 스토리)", "플롯 확장", "UGC/체류 강화", "상세 추정", "iOS 롤아웃 확인"],
       "confidence": "medium",
       "evidence": [
-        { "source": "play_release", "url": "https://play.google.com/store/apps/details?id=com.scatterlab.messenger&hl=ko&gl=KR" }
+        { "source": "play_release", "url": "https://play.google.com/store/apps/details?id=com.scatterlab.messenger&hl=ko&gl=KR" },
+        { "source": "appstore_release", "url": "https://apps.apple.com/kr/app/id1619030760" }
       ],
       "detected_on": "2026-12-01"
     },
