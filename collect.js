@@ -166,12 +166,27 @@ function extractTextPairs(html) {
   }
 }
 
+// 2026-12: Apple이 상세 페이지의 인앱 상품을 JSON "textPairs" 대신
+// Svelte 렌더 HTML(<div class="text-pair"><span>이름</span><span>가격</span>)
+// 로 직렬화하도록 바꿨다. JSON 파서가 실패하면 이 HTML 파서로 폴백한다.
+function extractTextPairsFromHtml(html) {
+  const re = /<div class="text-pair[^"]*">\s*<span>([^<]*)<\/span>\s*<span>([^<]*)<\/span>/g;
+  const pairs = [];
+  let m;
+  while ((m = re.exec(html)) !== null) {
+    const name = m[1].trim();
+    const price = m[2].trim();
+    if (name && price) pairs.push([name, price]);
+  }
+  return pairs.length ? pairs : null;
+}
+
 async function collectAppStoreIap(c) {
   if (!c.appstore_id) return [];
   const country = c.appstore_country || 'kr';
   const url = `https://apps.apple.com/${country}/app/id${c.appstore_id}`;
   const html = await get(url);
-  const pairs = extractTextPairs(html);
+  const pairs = extractTextPairs(html) || extractTextPairsFromHtml(html);
   if (!pairs) throw new Error('앱 상세 페이지에서 인앱 상품 목록을 찾지 못함');
 
   // 가격은 전각 원화(￦)로 오는 경우가 있어 통일한다.

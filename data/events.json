@@ -433,6 +433,36 @@
         { "source": "play_release", "url": "https://play.google.com/store/apps/details?id=ai.babechat.app&hl=ko&gl=KR" }
       ],
       "detected_on": "2026-12-01"
+    },
+    {
+      "id": "crack-2026-12-13-iap-lineup-shift",
+      "competitor_id": "crack",
+      "type": "promo",
+      "title": "크랙 인앱 상품 구성 교체 — 할인 번들 빠지고 고가 번들(₩99,000) 추가",
+      "summary": "앱스토어 노출 상위 인앱 상품이 10-07 기준선 대비 바뀌었다: '캔디팩 정가 ₩99,000'과 '크래커 12000+1000개 ₩13,500'이 새로 올라오고, 7월 프로모션의 '프로모션 상품 ₩12,500'과 할인가 '크래커 28000+2000개 ₩28,000'(정가 ₩39,000 버전은 유지)이 빠졌다. 기존 할인 프로모션이 끝나고 라인업이 교체된 것으로 보인다. ⚠ IAP 수집기가 약 2개월(10-07 이후) 중단됐다 오늘 복구돼, 변경이 실제로 언제 일어났는지는 특정할 수 없다(누적분).",
+      "starts_on": "2026-12-13",
+      "ends_on": null,
+      "signals": ["인앱 상품 교체", "할인 번들 종료", "고가 번들 ₩99,000", "변경 시점 미상"],
+      "confidence": "low",
+      "evidence": [
+        { "source": "appstore_iap", "url": "https://apps.apple.com/kr/app/id6740223370" }
+      ],
+      "detected_on": "2026-12-13"
+    },
+    {
+      "id": "bagelchat-2026-12-13-bonus-cream-promo",
+      "competitor_id": "bagelchat",
+      "type": "promo",
+      "title": "베이글챗 보너스 크림 번들 — 동일가에 크림 2배",
+      "summary": "앱스토어에 '크림 8,000개 + 보너스 8,000개 ₩15,000'과 '크림 14,000개 + 보너스 14,000개 ₩27,500' 두 상품이 새로 노출됐다. 같은 가격의 일반 상품(크림 8,000개 ₩15,000·14,000개 ₩27,500)이 그대로 남아 있어, 사실상 같은 값에 재화를 2배 주는 보너스 프로모션이다. 동시에 8월 신설했던 최저가 진입 상품 '600 Creams ₩1,500'은 빠졌다. ⚠ IAP 수집기가 약 2개월(10-07 이후) 중단됐다 오늘 복구돼, 프로모션 시작 시점은 특정할 수 없다.",
+      "starts_on": "2026-12-13",
+      "ends_on": null,
+      "signals": ["보너스 2배 프로모션", "동일가 재화 2배", "최저가 진입상품 제거", "변경 시점 미상"],
+      "confidence": "low",
+      "evidence": [
+        { "source": "appstore_iap", "url": "https://apps.apple.com/kr/app/id6749137461" }
+      ],
+      "detected_on": "2026-12-13"
     }
   ]
 }
