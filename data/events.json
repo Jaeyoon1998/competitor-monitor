@@ -21,10 +21,17 @@
       "summary": "크리에이터 대상 캐릭터 제작 콘테스트를 진행 중. UGC 공급을 늘리는 쪽에 자원을 쓰고 있다는 신호로, 캐릭터 수 자체가 경쟁 축임을 전제한 움직임.",
       "starts_on": "2026-07-23",
       "ends_on": null,
-      "signals": ["UGC 공급 확대", "크리에이터 확보", "종료일 미상"],
+      "signals": [
+        "UGC 공급 확대",
+        "크리에이터 확보",
+        "종료일 미상"
+      ],
       "confidence": "medium",
       "evidence": [
-        { "source": "play_release", "url": "https://play.google.com/store/apps/details?id=com.scatterlab.messenger" }
+        {
+          "source": "play_release",
+          "url": "https://play.google.com/store/apps/details?id=com.scatterlab.messenger"
+        }
       ],
       "detected_on": "2026-07-23"
     },
@@ -36,9 +43,17 @@
       "summary": "캐릭터 제작 프롬프트 입력 한도를 두 배로 늘려 목요일부터 순차 적용. 크리에이터 이탈 요인을 직접 제거한 업데이트로, 콘테스트와 한 묶음의 UGC 드라이브로 보인다.",
       "starts_on": "2026-07-16",
       "ends_on": null,
-      "signals": ["크리에이터 리텐션", "제작 제약 완화"],
+      "signals": [
+        "크리에이터 리텐션",
+        "제작 제약 완화"
+      ],
       "confidence": "high",
-      "evidence": [{ "source": "appstore_release", "url": "https://apps.apple.com/kr/app/id1619030760" }],
+      "evidence": [
+        {
+          "source": "appstore_release",
+          "url": "https://apps.apple.com/kr/app/id1619030760"
+        }
+      ],
       "detected_on": "2026-07-23"
     },
     {
@@ -49,9 +64,18 @@
       "summary": "동일 수량 상품이 서로 다른 가격으로 동시 노출 중 — 200피스가 ₩2,800과 ₩2,400, 1000피스가 ₩12,000과 ₩14,000. 할인 프로모션이거나 가격 테스트다. 구독 상품 제타패스는 1일권 ₩2,800 / 정기 ₩14,900.",
       "starts_on": "2026-07-23",
       "ends_on": null,
-      "signals": ["이중 가격", "할인 또는 가격 테스트", "구독+재화 병행"],
+      "signals": [
+        "이중 가격",
+        "할인 또는 가격 테스트",
+        "구독+재화 병행"
+      ],
       "confidence": "medium",
-      "evidence": [{ "source": "appstore_iap", "url": "https://apps.apple.com/kr/app/id1619030760" }],
+      "evidence": [
+        {
+          "source": "appstore_iap",
+          "url": "https://apps.apple.com/kr/app/id1619030760"
+        }
+      ],
       "detected_on": "2026-07-23"
     },
     {
@@ -62,11 +86,21 @@
       "summary": "제타가 안드로이드 3.42.4에서 댓글에 답글을 다는 '대댓글' 기능과 댓글에 스냅샷을 첨부하는 기능을 출시. 캐릭터 제작에 집중하던 최근 UGC 드라이브에 이어, 이번엔 이용자 간 커뮤니티·소셜 상호작용을 깊게 만들어 체류시간을 늘리려는 움직임으로 보인다.",
       "starts_on": "2026-07-29",
       "ends_on": null,
-      "signals": ["소셜 기능 확장", "커뮤니티 체류 강화", "대댓글/스냅샷 공유"],
+      "signals": [
+        "소셜 기능 확장",
+        "커뮤니티 체류 강화",
+        "대댓글/스냅샷 공유"
+      ],
       "confidence": "high",
       "evidence": [
-        { "source": "play_release", "url": "https://play.google.com/store/apps/details?id=com.scatterlab.messenger" },
-        { "source": "appstore_release", "url": "https://apps.apple.com/kr/app/id1619030760" }
+        {
+          "source": "play_release",
+          "url": "https://play.google.com/store/apps/details?id=com.scatterlab.messenger"
+        },
+        {
+          "source": "appstore_release",
+          "url": "https://apps.apple.com/kr/app/id1619030760"
+        }
       ],
       "detected_on": "2026-07-30"
     },
@@ -78,11 +112,21 @@
       "summary": "킹메이커가 되어 옥좌의 주인을 정하는 게임형 콘텐츠를 추가. 순수 채팅에서 게임 메커닉 쪽으로 확장하는 방향이라 체류시간 경쟁에 직접 영향.",
       "starts_on": "2026-07-10",
       "ends_on": null,
-      "signals": ["게임형 콘텐츠", "체류시간 확대", "채팅 외 확장"],
+      "signals": [
+        "게임형 콘텐츠",
+        "체류시간 확대",
+        "채팅 외 확장"
+      ],
       "confidence": "high",
       "evidence": [
-        { "source": "appstore_release", "url": "https://apps.apple.com/kr/app/id6740223370" },
-        { "source": "play_release", "url": "https://play.google.com/store/apps/details?id=com.wrtn.character" }
+        {
+          "source": "appstore_release",
+          "url": "https://apps.apple.com/kr/app/id6740223370"
+        },
+        {
+          "source": "play_release",
+          "url": "https://play.google.com/store/apps/details?id=com.wrtn.character"
+        }
       ],
       "detected_on": "2026-07-23"
     },
@@ -94,9 +138,18 @@
       "summary": "상품명이 아예 '프로모션 상품'인 항목 2종(₩5,900 · ₩12,500)이 상위에 노출 중이고, 동일 구성이 이중 가격이다 — 9,600+400개가 ₩13,500과 ₩9,900, 28,000+2,000개가 ₩39,000과 ₩28,000. 실질 27~28% 할인. 6곳 중 최고가 팩(₩126,000)을 가진 곳이라 고액 결제 상단도 열려 있다.",
       "starts_on": "2026-07-23",
       "ends_on": null,
-      "signals": ["명시적 프로모션 상품", "약 28% 할인", "고액 팩 ₩126,000"],
+      "signals": [
+        "명시적 프로모션 상품",
+        "약 28% 할인",
+        "고액 팩 ₩126,000"
+      ],
       "confidence": "high",
-      "evidence": [{ "source": "appstore_iap", "url": "https://apps.apple.com/kr/app/id6740223370" }],
+      "evidence": [
+        {
+          "source": "appstore_iap",
+          "url": "https://apps.apple.com/kr/app/id6740223370"
+        }
+      ],
       "detected_on": "2026-07-23"
     },
     {
@@ -107,11 +160,21 @@
       "summary": "1.0.3에서 영어 서비스를 개시하고 이미지 연출을 강화. 정식 버전 도달 직후 바로 해외로 나가는 구성이라, 국내 경쟁보다 글로벌 선점을 노린 것으로 보인다.",
       "starts_on": "2026-06-17",
       "ends_on": null,
-      "signals": ["글로벌 확장", "영어 지원", "이미지 연출 강화"],
+      "signals": [
+        "글로벌 확장",
+        "영어 지원",
+        "이미지 연출 강화"
+      ],
       "confidence": "high",
       "evidence": [
-        { "source": "play_release", "url": "https://play.google.com/store/apps/details?id=com.konrev.bagelchat" },
-        { "source": "appstore_release", "url": "https://apps.apple.com/kr/app/id6749137461" }
+        {
+          "source": "play_release",
+          "url": "https://play.google.com/store/apps/details?id=com.konrev.bagelchat"
+        },
+        {
+          "source": "appstore_release",
+          "url": "https://apps.apple.com/kr/app/id6749137461"
+        }
       ],
       "detected_on": "2026-07-23"
     },
@@ -123,9 +186,18 @@
       "summary": "오디오 드라마·웹소설 플랫폼이던 플링이 AI 채팅 기능을 붙였다. 효과음·이미지·오디오를 결합한 형태로, 기존 오디오 IP와 성우 자산을 그대로 얹을 수 있어 신규 진입자 중 차별화 요소가 가장 뚜렷하다.",
       "starts_on": "2026-06-27",
       "ends_on": null,
-      "signals": ["카테고리 진입", "오디오 자산 결합", "멀티모달 채팅"],
+      "signals": [
+        "카테고리 진입",
+        "오디오 자산 결합",
+        "멀티모달 채팅"
+      ],
       "confidence": "high",
-      "evidence": [{ "source": "play_release", "url": "https://play.google.com/store/apps/details?id=com.plingcast.app" }],
+      "evidence": [
+        {
+          "source": "play_release",
+          "url": "https://play.google.com/store/apps/details?id=com.plingcast.app"
+        }
+      ],
       "detected_on": "2026-07-23"
     },
     {
@@ -136,9 +208,18 @@
       "summary": "모든 수량대(25·50·100 플링)가 세 가지 가격으로 동시에 노출된다. 6곳 중 가장 조직적인 가격 실험이거나 할인 구간 운영이며, 최저가와 최고가 차이가 약 20%다.",
       "starts_on": "2026-07-23",
       "ends_on": null,
-      "signals": ["3단 가격 병행", "약 20% 폭", "가격 실험 정황"],
+      "signals": [
+        "3단 가격 병행",
+        "약 20% 폭",
+        "가격 실험 정황"
+      ],
       "confidence": "medium",
-      "evidence": [{ "source": "appstore_iap", "url": "https://apps.apple.com/kr/app/id1497832962" }],
+      "evidence": [
+        {
+          "source": "appstore_iap",
+          "url": "https://apps.apple.com/kr/app/id1497832962"
+        }
+      ],
       "detected_on": "2026-07-23"
     },
     {
@@ -149,9 +230,18 @@
       "summary": "'N원어치 잼' 방식으로 가격을 그대로 상품명에 쓰고, 최고가 팩이 ₩17,000에 그친다. 크랙 ₩126,000 · 베이비챗 ₩143,000과 대비되어 고액 결제 유저를 받을 그릇이 없는 상태다. 동일 금액 상품 중복 노출(₩3,300·₩5,500·₩6,600·₩9,900)도 함께 관찰된다.",
       "starts_on": "2026-07-23",
       "ends_on": null,
-      "signals": ["결제 상단 ₩17,000", "고래 수용 불가", "중복 가격 노출"],
+      "signals": [
+        "결제 상단 ₩17,000",
+        "고래 수용 불가",
+        "중복 가격 노출"
+      ],
       "confidence": "medium",
-      "evidence": [{ "source": "appstore_iap", "url": "https://apps.apple.com/kr/app/id6468766519" }],
+      "evidence": [
+        {
+          "source": "appstore_iap",
+          "url": "https://apps.apple.com/kr/app/id6468766519"
+        }
+      ],
       "detected_on": "2026-07-23"
     },
     {
@@ -162,11 +252,21 @@
       "summary": "안드로이드 베타 출시 이후 4월 초부터 안정성 개선만 있고 기능 업데이트가 없다. 반면 인앱 상품은 ₩6,500~₩143,000으로 6곳 중 결제 상단이 가장 높아, 제품 성숙도 대비 과금 설계가 앞서 있다.",
       "starts_on": "2026-04-04",
       "ends_on": null,
-      "signals": ["베타 정체", "결제 상단 ₩143,000", "제품-과금 불균형"],
+      "signals": [
+        "베타 정체",
+        "결제 상단 ₩143,000",
+        "제품-과금 불균형"
+      ],
       "confidence": "high",
       "evidence": [
-        { "source": "play_release", "url": "https://play.google.com/store/apps/details?id=ai.babechat.app" },
-        { "source": "appstore_iap", "url": "https://apps.apple.com/kr/app/id6740225767" }
+        {
+          "source": "play_release",
+          "url": "https://play.google.com/store/apps/details?id=ai.babechat.app"
+        },
+        {
+          "source": "appstore_iap",
+          "url": "https://apps.apple.com/kr/app/id6740225767"
+        }
       ],
       "detected_on": "2026-07-23"
     },
@@ -178,11 +278,21 @@
       "summary": "플링이 이용자가 직접 채팅 작품(플레이챗)을 만들어 공개/비공개/링크공개로 공유하고, 나만의 페르소나를 만드는 기능을 출시. 안드로이드 3.2.0(7/29)·iOS 5.1.0(8/4)에 순차 반영됐다. 6월 플레이챗(AI 채팅) 진입에 이어 소비자를 창작자로 돌려 콘텐츠 공급을 늘리는 UGC 개방 단계로, 제타의 크리에이터 드라이브와 같은 방향이다.",
       "starts_on": "2026-07-29",
       "ends_on": null,
-      "signals": ["UGC 제작 개방", "작품 공유(공개/비공개/링크)", "페르소나"],
+      "signals": [
+        "UGC 제작 개방",
+        "작품 공유(공개/비공개/링크)",
+        "페르소나"
+      ],
       "confidence": "high",
       "evidence": [
-        { "source": "play_release", "url": "https://play.google.com/store/apps/details?id=com.plingcast.app" },
-        { "source": "appstore_release", "url": "https://apps.apple.com/kr/app/id1497832962" }
+        {
+          "source": "play_release",
+          "url": "https://play.google.com/store/apps/details?id=com.plingcast.app"
+        },
+        {
+          "source": "appstore_release",
+          "url": "https://apps.apple.com/kr/app/id1497832962"
+        }
       ],
       "detected_on": "2026-08-05"
     },
@@ -194,11 +304,21 @@
       "summary": "제타가 크리에이터의 게시물 노출을 돕는 '크리에이터 피드'를 출시. 안드로이드 3.43.1(8/6)에 이어 iOS 3.43.1(8/8)에도 반영돼 양 플랫폼 롤아웃이 완료됐다. SNS형 게시물 업로드 참여가 저조하던 문제를 피드로 풀려는 것으로, 최근 크리에이터 콘테스트·대댓글 등 UGC·소셜 강화 흐름의 연장선이다.",
       "starts_on": "2026-08-06",
       "ends_on": null,
-      "signals": ["크리에이터 피드", "UGC 노출 강화", "소셜 피드"],
+      "signals": [
+        "크리에이터 피드",
+        "UGC 노출 강화",
+        "소셜 피드"
+      ],
       "confidence": "high",
       "evidence": [
-        { "source": "play_release", "url": "https://play.google.com/store/apps/details?id=com.scatterlab.messenger" },
-        { "source": "appstore_release", "url": "https://apps.apple.com/kr/app/id1619030760" }
+        {
+          "source": "play_release",
+          "url": "https://play.google.com/store/apps/details?id=com.scatterlab.messenger"
+        },
+        {
+          "source": "appstore_release",
+          "url": "https://apps.apple.com/kr/app/id1619030760"
+        }
       ],
       "detected_on": "2026-08-07"
     },
@@ -210,10 +330,17 @@
       "summary": "플링이 iOS 5.1.2에서 입력 버튼만 누르면 다음 대사를 상황에 맞게 자동으로 이어주는 '채팅 자동진행' 기능을 출시. 다음 말을 고민하는 입력 마찰을 없애 대화 지속률을 높이려는 리텐션형 업데이트로, 최근 플레이챗(AI 채팅)·UGC 개방에 이은 채팅 UX 다듬기 단계로 보인다.",
       "starts_on": "2026-08-13",
       "ends_on": null,
-      "signals": ["입력 마찰 제거", "대화 지속률", "채팅 UX 개선"],
+      "signals": [
+        "입력 마찰 제거",
+        "대화 지속률",
+        "채팅 UX 개선"
+      ],
       "confidence": "high",
       "evidence": [
-        { "source": "appstore_release", "url": "https://apps.apple.com/kr/app/id1497832962" }
+        {
+          "source": "appstore_release",
+          "url": "https://apps.apple.com/kr/app/id1497832962"
+        }
       ],
       "detected_on": "2026-08-14"
     },
@@ -225,11 +352,21 @@
       "summary": "제타가 안드로이드 3.46.3에서 전 세계 이용자의 플롯을 하나로 통합하고, 프로필 페이지 상단에 커버 이미지를 붙이는 기능을 출시. iOS 3.46.3(8/14)에도 동일 반영돼 양 플랫폼 롤아웃이 완료됐다. 글로벌 콘텐츠 풀을 한데 모아 발견성을 높이고 프로필을 꾸미게 하는 방향으로, 최근 크리에이터 피드·콘테스트·대댓글로 이어온 UGC·소셜 강화 흐름의 연장선이다. '플롯 통합'의 구체 범위는 릴리스 노트 문구 기반 해석이라 단정은 보류.",
       "starts_on": "2026-08-14",
       "ends_on": null,
-      "signals": ["글로벌 콘텐츠 통합", "프로필 커버", "UGC/소셜 강화"],
+      "signals": [
+        "글로벌 콘텐츠 통합",
+        "프로필 커버",
+        "UGC/소셜 강화"
+      ],
       "confidence": "medium",
       "evidence": [
-        { "source": "play_release", "url": "https://play.google.com/store/apps/details?id=com.scatterlab.messenger" },
-        { "source": "appstore_release", "url": "https://apps.apple.com/kr/app/id1619030760" }
+        {
+          "source": "play_release",
+          "url": "https://play.google.com/store/apps/details?id=com.scatterlab.messenger"
+        },
+        {
+          "source": "appstore_release",
+          "url": "https://apps.apple.com/kr/app/id1619030760"
+        }
       ],
       "detected_on": "2026-08-15"
     },
@@ -241,10 +378,17 @@
       "summary": "베이글챗이 인앱 상품에 최저가 팩 '600 Creams ₩1,500'을 추가. 기존 최저가는 크림 2,000개 ₩4,400이었는데 그보다 낮은 소액 가격대를 새로 열었다. 첫 결제 문턱을 낮춰 소액 결제 전환을 늘리려는 움직임으로 보인다(가격 변경은 사실, 의도는 추정).",
       "starts_on": "2026-08-22",
       "ends_on": null,
-      "signals": ["최저가 진입 SKU", "₩1,500 소액 결제", "첫 결제 문턱 인하"],
+      "signals": [
+        "최저가 진입 SKU",
+        "₩1,500 소액 결제",
+        "첫 결제 문턱 인하"
+      ],
       "confidence": "medium",
       "evidence": [
-        { "source": "appstore_iap", "url": "https://apps.apple.com/kr/app/id6749137461" }
+        {
+          "source": "appstore_iap",
+          "url": "https://apps.apple.com/kr/app/id6749137461"
+        }
       ],
       "detected_on": "2026-08-22"
     },
@@ -256,11 +400,21 @@
       "summary": "플링이 iOS 5.2.0에서 원하는 순간에 다른 선택을 해 대화를 새로 갈래치는 '채팅방 분기'와, 캐릭터 답변 후보 중 마음에 드는 것을 골라 이어가는 '채팅 답변 선택'을 출시. 하나의 대화에서 여러 갈래·선택지를 제공해 재플레이와 몰입을 높이려는 인터랙티브 스토리형 업데이트로, 최근 채팅 자동진행·UGC 개방에 이은 채팅 UX 심화 단계로 보인다.",
       "starts_on": "2026-09-07",
       "ends_on": null,
-      "signals": ["대화 분기/선택지", "재플레이 강화", "채팅 UX 심화"],
+      "signals": [
+        "대화 분기/선택지",
+        "재플레이 강화",
+        "채팅 UX 심화"
+      ],
       "confidence": "high",
       "evidence": [
-        { "source": "appstore_release", "url": "https://apps.apple.com/kr/app/id1497832962" },
-        { "source": "play_release", "url": "https://play.google.com/store/apps/details?id=com.plingcast.app&hl=ko&gl=KR" }
+        {
+          "source": "appstore_release",
+          "url": "https://apps.apple.com/kr/app/id1497832962"
+        },
+        {
+          "source": "play_release",
+          "url": "https://play.google.com/store/apps/details?id=com.plingcast.app&hl=ko&gl=KR"
+        }
       ],
       "detected_on": "2026-09-08"
     },
@@ -272,9 +426,19 @@
       "summary": "러비더비 App Store 상위 노출 인앱 상품에서 중복 노출되던 '6,600원어치 잼(₩6,600)' 슬롯 하나가 빠지고 '12,900원어치 잼(₩12,900)'이 하나 더 노출되도록 바뀌었다(중복 노출 금액대가 ₩3,300·₩5,500·₩6,600·₩9,900 → ₩3,300·₩5,500·₩9,900·₩12,900). 개별 상품 가격이 내려간 할인은 아니며 최고가 팩은 여전히 ₩17,000이다. 신규 SKU 없이 노출 구성만 바뀐 것이라 중간가대를 살짝 끌어올린 것이거나 스토어 노출 순서 변동일 수 있어 단정은 보류. (수집기 set 기반 diff 로는 [추가]/[삭제]가 잡히지 않아 git 히스토리로 수동 대조함.)",
       "starts_on": "2026-09-14",
       "ends_on": null,
-      "signals": ["중간가 슬롯 상향", "₩6,600→₩12,900 노출 교체", "가격 변동 아님", "저신뢰/추정"],
+      "signals": [
+        "중간가 슬롯 상향",
+        "₩6,600→₩12,900 노출 교체",
+        "가격 변동 아님",
+        "저신뢰/추정"
+      ],
       "confidence": "low",
-      "evidence": [{ "source": "appstore_iap", "url": "https://apps.apple.com/kr/app/id6468766519" }],
+      "evidence": [
+        {
+          "source": "appstore_iap",
+          "url": "https://apps.apple.com/kr/app/id6468766519"
+        }
+      ],
       "detected_on": "2026-09-14"
     },
     {
@@ -285,11 +449,22 @@
       "summary": "제타가 iOS·Android 3.49.21 릴리스 노트에서 '요새 부쩍 쏟아져 나오는 플러그인들'을 전면에 내세웠다. 특정 신기능을 날짜와 함께 공지한 것이 아니라 플러그인이 계속 늘고 있음을 홍보하는 캐주얼한 문구로, 크리에이터 콘테스트·제작 프롬프트 확대·크리에이터 피드에 이은 UGC/확장성 축의 연장으로 해석된다. 다만 릴리스 노트 문구만으로는 신규 플러그인 시스템 출시인지 기존 생태계 홍보인지 단정하기 어려워 신뢰도는 medium.",
       "starts_on": "2026-09-16",
       "ends_on": null,
-      "signals": ["플러그인 생태계", "확장성/UGC 축", "릴리스 노트 홍보", "medium 추정"],
+      "signals": [
+        "플러그인 생태계",
+        "확장성/UGC 축",
+        "릴리스 노트 홍보",
+        "medium 추정"
+      ],
       "confidence": "medium",
       "evidence": [
-        { "source": "appstore_release", "url": "https://apps.apple.com/kr/app/id1619030760" },
-        { "source": "play_release", "url": "https://play.google.com/store/apps/details?id=com.scatterlab.messenger&hl=ko&gl=KR" }
+        {
+          "source": "appstore_release",
+          "url": "https://apps.apple.com/kr/app/id1619030760"
+        },
+        {
+          "source": "play_release",
+          "url": "https://play.google.com/store/apps/details?id=com.scatterlab.messenger&hl=ko&gl=KR"
+        }
       ],
       "detected_on": "2026-09-17"
     },
@@ -301,11 +476,22 @@
       "summary": "베이비챗이 안드로이드 0.1.20에서 AI로 만든 이미지를 기기 갤러리에 바로 저장하는 기능과 외부 링크 열 때 브라우저를 선택하는 기능을 추가했다(그 외 입력 화면 사용성·안정성 개선). 기능 자체는 소소한 QoL이지만, 4월 이후 안정성 개선만 있고 기능 업데이트가 없다고 기록해둔 베이비챗이 오랜만에 실제 기능을 움직였다는 점이 신호다. 생성 이미지를 기기에 내보내게 열어준 것이라 이미지 생성 결과물 활용·공유를 밀어보려는 흐름일 수 있다(의도는 추정). 11/2 iOS 0.1.22에도 동일 기능(갤러리 저장·브라우저 선택)이 올라와 양대 스토어 롤아웃이 확인됐다.",
       "starts_on": "2026-09-22",
       "ends_on": null,
-      "signals": ["베타 정체 후 기능 재개", "AI 이미지 갤러리 저장", "소소한 QoL", "iOS 롤아웃 확인"],
+      "signals": [
+        "베타 정체 후 기능 재개",
+        "AI 이미지 갤러리 저장",
+        "소소한 QoL",
+        "iOS 롤아웃 확인"
+      ],
       "confidence": "medium",
       "evidence": [
-        { "source": "play_release", "url": "https://play.google.com/store/apps/details?id=ai.babechat.app&hl=ko&gl=KR" },
-        { "source": "appstore_release", "url": "https://apps.apple.com/kr/app/id6740225767" }
+        {
+          "source": "play_release",
+          "url": "https://play.google.com/store/apps/details?id=ai.babechat.app&hl=ko&gl=KR"
+        },
+        {
+          "source": "appstore_release",
+          "url": "https://apps.apple.com/kr/app/id6740225767"
+        }
       ],
       "detected_on": "2026-10-01"
     },
@@ -317,11 +503,22 @@
       "summary": "플링이 안드로이드 3.2.10에서 색상 테마·글자 크기·줄간격을 직접 조절해 채팅 화면을 꾸미는 기능과 폴더블·태블릿 큰 화면 최적화를 추가했다. 자동진행·분기·답변 선택으로 이어온 채팅 UX 다듬기 흐름의 연장선에서 이번엔 화면 개인화와 기기 커버리지를 넓힌 QoL 업데이트로 보인다(의도는 추정). iOS 5.2.2(2026-10-05)에도 동일한 '채팅 화면 테마'가 올라와 양대 스토어 롤아웃이 마무리됐다.",
       "starts_on": "2026-10-02",
       "ends_on": null,
-      "signals": ["채팅 화면 개인화", "폴더블/태블릿 지원", "채팅 UX QoL", "의도 추정"],
+      "signals": [
+        "채팅 화면 개인화",
+        "폴더블/태블릿 지원",
+        "채팅 UX QoL",
+        "의도 추정"
+      ],
       "confidence": "high",
       "evidence": [
-        { "source": "play_release", "url": "https://play.google.com/store/apps/details?id=com.plingcast.app&hl=ko&gl=KR" },
-        { "source": "appstore_release", "url": "https://apps.apple.com/kr/app/id1497832962" }
+        {
+          "source": "play_release",
+          "url": "https://play.google.com/store/apps/details?id=com.plingcast.app&hl=ko&gl=KR"
+        },
+        {
+          "source": "appstore_release",
+          "url": "https://apps.apple.com/kr/app/id1497832962"
+        }
       ],
       "detected_on": "2026-10-03"
     },
@@ -333,10 +530,18 @@
       "summary": "제타가 안드로이드 3.50.56 릴리스 노트에서 '제타의 대명절 할로윈 시즌이 다가옵니다. 기기묘묘하게 바뀔 제타의 구석구석을 확인해 보세요'라며 할로윈 시즌을 예고했다. 기간·보상이 명시되지 않은 예고성 문구라 구체 구성은 아직 알 수 없으나, 앱 전반을 시즌 테마로 꾸미는 기간제 시즌 이벤트였다. 11/4 안드로이드 3.51.63 릴리스 노트('할로윈 샤타 내리고 까맣게 돌아온 제타입니다')에서 시즌 테마를 내렸다고 밝혀 종료가 확인됐다 — 10월 중순 예고 후 11/4 직전까지 약 3주간 운영. 종료일은 테마 제거 릴리스 기준이라 정확한 마지막 날은 추정.",
       "starts_on": "2026-10-14",
       "ends_on": "2026-11-04",
-      "signals": ["할로윈 시즌", "시즌제 테마 이벤트", "11/4 종료 확인", "약 3주 운영"],
+      "signals": [
+        "할로윈 시즌",
+        "시즌제 테마 이벤트",
+        "11/4 종료 확인",
+        "약 3주 운영"
+      ],
       "confidence": "medium",
       "evidence": [
-        { "source": "play_release", "url": "https://play.google.com/store/apps/details?id=com.scatterlab.messenger&hl=ko&gl=KR" }
+        {
+          "source": "play_release",
+          "url": "https://play.google.com/store/apps/details?id=com.scatterlab.messenger&hl=ko&gl=KR"
+        }
       ],
       "detected_on": "2026-10-15"
     },
@@ -348,11 +553,22 @@
       "summary": "제타가 iOS·Android 3.51.4 릴리스 노트에서 '세계 최초의 제타 x PixAI 콜라보 = 자캐 콘테스트'를 알리며 이용자에게 자작 캐릭터 출품을 독려했다. 외부 AI 이미지 생성 플랫폼(PixAI)과 손잡고 자캐 제작 콘테스트를 여는 구성으로, 크리에이터 콘테스트·제작 프롬프트 확대·크리에이터 피드·플러그인 생태계로 이어온 UGC·크리에이터 드라이브를 이번엔 외부 플랫폼 제휴로 확장한 첫 사례다. 기간·보상·콘테스트 규칙은 릴리스 노트에 명시되지 않아 구체 구성은 추정 보류(콜라보·콘테스트 개최 자체는 사실).",
       "starts_on": "2026-10-21",
       "ends_on": null,
-      "signals": ["외부 AI 플랫폼 제휴", "자캐 콘테스트(UGC)", "세계 최초 콜라보", "기간/보상 미명시"],
+      "signals": [
+        "외부 AI 플랫폼 제휴",
+        "자캐 콘테스트(UGC)",
+        "세계 최초 콜라보",
+        "기간/보상 미명시"
+      ],
       "confidence": "medium",
       "evidence": [
-        { "source": "appstore_release", "url": "https://apps.apple.com/kr/app/id1619030760" },
-        { "source": "play_release", "url": "https://play.google.com/store/apps/details?id=com.scatterlab.messenger&hl=ko&gl=KR" }
+        {
+          "source": "appstore_release",
+          "url": "https://apps.apple.com/kr/app/id1619030760"
+        },
+        {
+          "source": "play_release",
+          "url": "https://play.google.com/store/apps/details?id=com.scatterlab.messenger&hl=ko&gl=KR"
+        }
       ],
       "detected_on": "2026-10-22"
     },
@@ -364,11 +580,22 @@
       "summary": "베이글챗이 iOS 1.0.12에서 홈/채팅방 디자인 개편, 태블릿(분할 화면) 지원, 채팅방 즐겨찾기 고정(최대 20개), 추천 답변 자동 받기, 특정 메시지 지점까지 채팅방 복사해 분기 전개, 대화 중 이미지(에셋) 숨기기를 추가했다. 버그 수정 수준이 아니라 멀티 디바이스 지원과 대화 UX 편의 기능을 한 번에 넓힌 업데이트로, 아직 초기(1.0.x) 앱이 사용성·리텐션 기능을 빠르게 채워가는 단계로 보인다. 12/1 안드로이드 1.0.12('소소한 버그 수정·사용성 개선'으로만 표기)가 올라와 양대 스토어 롤아웃이 확인됐다.",
       "starts_on": "2026-11-17",
       "ends_on": null,
-      "signals": ["태블릿/멀티디바이스 지원", "채팅방 복사(분기)", "즐겨찾기", "추천답변 자동화"],
+      "signals": [
+        "태블릿/멀티디바이스 지원",
+        "채팅방 복사(분기)",
+        "즐겨찾기",
+        "추천답변 자동화"
+      ],
       "confidence": "high",
       "evidence": [
-        { "source": "appstore_release", "url": "https://apps.apple.com/kr/app/%EB%B2%A0%EC%9D%B4%EA%B8%80%EC%B1%97-ai-%EC%BA%90%EB%A6%AD%ED%84%B0-%EC%B1%84%ED%8C%85/id6749137461?uo=4" },
-        { "source": "play_release", "url": "https://play.google.com/store/apps/details?id=com.konrev.bagelchat&hl=ko&gl=KR" }
+        {
+          "source": "appstore_release",
+          "url": "https://apps.apple.com/kr/app/%EB%B2%A0%EC%9D%B4%EA%B8%80%EC%B1%97-ai-%EC%BA%90%EB%A6%AD%ED%84%B0-%EC%B1%84%ED%8C%85/id6749137461?uo=4"
+        },
+        {
+          "source": "play_release",
+          "url": "https://play.google.com/store/apps/details?id=com.konrev.bagelchat&hl=ko&gl=KR"
+        }
       ],
       "detected_on": "2026-11-19"
     },
@@ -380,11 +607,22 @@
       "summary": "플링이 3.5.0에서 크리에이터 채널 개편(한 크리에이터의 전 작품 모아보기), 작품 후원하기(플링 재화로 응원 전달), 공식 인증 배지, 검색·팔로잉을 플레이챗/보이스/성우로 세분화, 작품 공개 시 내 채널 자동 생성(팔로워·후원 수취)을 추가했다. 단순 기능 추가를 넘어 크리에이터가 팔로워를 모으고 후원으로 수익화하는 플랫폼/크리에이터 이코노미 구조로 전환하는 업데이트로 보인다.",
       "starts_on": "2026-11-17",
       "ends_on": null,
-      "signals": ["크리에이터 이코노미", "후원(재화 수익화)", "공식 인증 배지", "채널 자동 생성"],
+      "signals": [
+        "크리에이터 이코노미",
+        "후원(재화 수익화)",
+        "공식 인증 배지",
+        "채널 자동 생성"
+      ],
       "confidence": "high",
       "evidence": [
-        { "source": "play_release", "url": "https://play.google.com/store/apps/details?id=com.plingcast.app&hl=ko&gl=KR" },
-        { "source": "appstore_release", "url": "https://apps.apple.com/kr/app/%ED%94%8C%EB%A7%81-%EC%97%AC%EC%84%B1%ED%96%A5-ai-%EC%B1%84%ED%8C%85-%EC%98%A4%EB%94%94%EC%98%A4%EB%93%9C%EB%9D%BC%EB%A7%88/id1497832962?uo=4" }
+        {
+          "source": "play_release",
+          "url": "https://play.google.com/store/apps/details?id=com.plingcast.app&hl=ko&gl=KR"
+        },
+        {
+          "source": "appstore_release",
+          "url": "https://apps.apple.com/kr/app/%ED%94%8C%EB%A7%81-%EC%97%AC%EC%84%B1%ED%96%A5-ai-%EC%B1%84%ED%8C%85-%EC%98%A4%EB%94%94%EC%98%A4%EB%93%9C%EB%9D%BC%EB%A7%88/id1497832962?uo=4"
+        }
       ],
       "detected_on": "2026-11-20"
     },
@@ -396,10 +634,17 @@
       "summary": "제타가 안드로이드 3.53.9 릴리스 노트에서 캐릭터/플롯 '제작 기능'을 추가로 업그레이드하고 버그를 수정했다고 안내. 노트가 유저 제작 '아포칼립스' 플롯을 예시로 들며 UGC 품질을 강조 — 구체 변경점은 명시되지 않았으나, 크리에이터 제작 편의를 계속 밀어 UGC 공급을 늘리는 기존 흐름의 연장선으로 보인다.",
       "starts_on": "2026-11-27",
       "ends_on": null,
-      "signals": ["제작 기능 강화", "UGC 드라이브 지속", "구체 변경점 미상"],
+      "signals": [
+        "제작 기능 강화",
+        "UGC 드라이브 지속",
+        "구체 변경점 미상"
+      ],
       "confidence": "medium",
       "evidence": [
-        { "source": "play_release", "url": "https://play.google.com/store/apps/details?id=com.scatterlab.messenger&hl=ko&gl=KR" }
+        {
+          "source": "play_release",
+          "url": "https://play.google.com/store/apps/details?id=com.scatterlab.messenger&hl=ko&gl=KR"
+        }
       ],
       "detected_on": "2026-11-29"
     },
@@ -411,11 +656,23 @@
       "summary": "제타가 안드로이드 3.53.23 릴리스 노트에서 '에피소드' 기능을 새로 출시했다고 알렸다('플롯 하나가 시트콤이 될지 대하드라마가 될지'). 기존 플롯(스토리) 위에 회차형으로 이야기를 이어가게 하는 신규 콘텐츠 시스템으로 보이며, 11/27 제작 기능 업그레이드에 이어 캐릭터/플롯 중심 UGC·체류 강화 흐름의 연장선이다. 기능 출시 자체는 릴리스 노트에 명시(사실)이나 '에피소드'의 구체 작동 방식은 문구 기반 해석이라 상세는 추정. 12/11 iOS 3.53.23에도 동일 '에피소드' 출시 문구가 올라와 양대 스토어 롤아웃이 확인됐다.",
       "starts_on": "2026-11-30",
       "ends_on": null,
-      "signals": ["에피소드(회차형 스토리)", "플롯 확장", "UGC/체류 강화", "상세 추정", "iOS 롤아웃 확인"],
+      "signals": [
+        "에피소드(회차형 스토리)",
+        "플롯 확장",
+        "UGC/체류 강화",
+        "상세 추정",
+        "iOS 롤아웃 확인"
+      ],
       "confidence": "medium",
       "evidence": [
-        { "source": "play_release", "url": "https://play.google.com/store/apps/details?id=com.scatterlab.messenger&hl=ko&gl=KR" },
-        { "source": "appstore_release", "url": "https://apps.apple.com/kr/app/id1619030760" }
+        {
+          "source": "play_release",
+          "url": "https://play.google.com/store/apps/details?id=com.scatterlab.messenger&hl=ko&gl=KR"
+        },
+        {
+          "source": "appstore_release",
+          "url": "https://apps.apple.com/kr/app/id1619030760"
+        }
       ],
       "detected_on": "2026-12-01"
     },
@@ -427,10 +684,17 @@
       "summary": "베이비챗이 안드로이드 0.1.23 릴리스 노트에서 '미국 지역 서비스를 지원합니다'라고 밝혀 미국 시장 진출을 시작했다(그 외 알림 누락·안정성 개선). 베타(0.1.x) 단계임에도 해외로 나가는 구성으로, 베이글챗의 영어 서비스 개시와 같은 글로벌 선점 흐름에 합류한 신호다. 지역 지원은 사실, 실제 현지화·과금 구성 등 세부는 미확인.",
       "starts_on": "2026-11-27",
       "ends_on": null,
-      "signals": ["미국 시장 진출", "글로벌 확장", "베타 단계 해외 전개"],
+      "signals": [
+        "미국 시장 진출",
+        "글로벌 확장",
+        "베타 단계 해외 전개"
+      ],
       "confidence": "high",
       "evidence": [
-        { "source": "play_release", "url": "https://play.google.com/store/apps/details?id=ai.babechat.app&hl=ko&gl=KR" }
+        {
+          "source": "play_release",
+          "url": "https://play.google.com/store/apps/details?id=ai.babechat.app&hl=ko&gl=KR"
+        }
       ],
       "detected_on": "2026-12-01"
     },
@@ -442,10 +706,18 @@
       "summary": "앱스토어 노출 상위 인앱 상품이 10-07 기준선 대비 바뀌었다: '캔디팩 정가 ₩99,000'과 '크래커 12000+1000개 ₩13,500'이 새로 올라오고, 7월 프로모션의 '프로모션 상품 ₩12,500'과 할인가 '크래커 28000+2000개 ₩28,000'(정가 ₩39,000 버전은 유지)이 빠졌다. 기존 할인 프로모션이 끝나고 라인업이 교체된 것으로 보인다. ⚠ IAP 수집기가 약 2개월(10-07 이후) 중단됐다 오늘 복구돼, 변경이 실제로 언제 일어났는지는 특정할 수 없다(누적분).",
       "starts_on": "2026-12-13",
       "ends_on": null,
-      "signals": ["인앱 상품 교체", "할인 번들 종료", "고가 번들 ₩99,000", "변경 시점 미상"],
+      "signals": [
+        "인앱 상품 교체",
+        "할인 번들 종료",
+        "고가 번들 ₩99,000",
+        "변경 시점 미상"
+      ],
       "confidence": "low",
       "evidence": [
-        { "source": "appstore_iap", "url": "https://apps.apple.com/kr/app/id6740223370" }
+        {
+          "source": "appstore_iap",
+          "url": "https://apps.apple.com/kr/app/id6740223370"
+        }
       ],
       "detected_on": "2026-12-13"
     },
@@ -457,12 +729,43 @@
       "summary": "앱스토어에 '크림 8,000개 + 보너스 8,000개 ₩15,000'과 '크림 14,000개 + 보너스 14,000개 ₩27,500' 두 상품이 새로 노출됐다. 같은 가격의 일반 상품(크림 8,000개 ₩15,000·14,000개 ₩27,500)이 그대로 남아 있어, 사실상 같은 값에 재화를 2배 주는 보너스 프로모션이다. 동시에 8월 신설했던 최저가 진입 상품 '600 Creams ₩1,500'은 빠졌다. ⚠ IAP 수집기가 약 2개월(10-07 이후) 중단됐다 오늘 복구돼, 프로모션 시작 시점은 특정할 수 없다.",
       "starts_on": "2026-12-13",
       "ends_on": null,
-      "signals": ["보너스 2배 프로모션", "동일가 재화 2배", "최저가 진입상품 제거", "변경 시점 미상"],
+      "signals": [
+        "보너스 2배 프로모션",
+        "동일가 재화 2배",
+        "최저가 진입상품 제거",
+        "변경 시점 미상"
+      ],
       "confidence": "low",
       "evidence": [
-        { "source": "appstore_iap", "url": "https://apps.apple.com/kr/app/id6749137461" }
+        {
+          "source": "appstore_iap",
+          "url": "https://apps.apple.com/kr/app/id6749137461"
+        }
       ],
       "detected_on": "2026-12-13"
+    },
+    {
+      "id": "bagelchat-2026-12-14-v1016-light-theme-voice-i18n",
+      "competitor_id": "bagelchat",
+      "type": "update",
+      "title": "베이글챗 v1.0.16 — 라이트 테마·음성 입력·6개 언어 추가",
+      "summary": "안드로이드 1.0.16에서 라이트 테마와 입력창 음성 입력을 추가하고, 프랑스어·독일어·태국어·인도네시아어·베트남어·아랍어 6개 언어 지원을 더했다. 접근성 개선과 함께 유럽·동남아·중동으로 사용자층을 넓히려는 로컬라이제이션 확장 움직임으로 읽힌다.",
+      "starts_on": "2026-12-14",
+      "ends_on": null,
+      "signals": [
+        "6개 언어 추가",
+        "해외 시장 확장",
+        "음성 입력",
+        "라이트 테마"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "source": "play_release",
+          "url": "https://play.google.com/store/apps/details?id=com.konrev.bagelchat&hl=ko&gl=KR"
+        }
+      ],
+      "detected_on": "2026-12-17"
     }
   ]
 }

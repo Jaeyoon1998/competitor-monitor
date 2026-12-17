@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-17",
+  "collected_at": "2026-12-17T00:03:40.515Z",
+  "items": [
+    {
+      "competitor_id": "zeta",
+      "source": "play_release",
+      "external_id": "v3.55.1",
+      "title": "Android 3.55.1 업데이트",
+      "body": "이번 업데이트는 화려한 신기능 대신, 최적화로 기초 체력부터 키웠습니다. 기본을 잘해야 오래 가기에…",
+      "url": "https://play.google.com/store/apps/details?id=com.scatterlab.messenger&hl=ko&gl=KR",
+      "published_at": "2026-12-11",
+      "competitor_name": "제타",
+      "fetched_at": "2026-12-17T00:03:40.515Z",
+      "fingerprint": "2ac0bc401e77f8b5"
+    },
+    {
+      "competitor_id": "crack",
+      "source": "appstore_release",
+      "external_id": "v2.2.11",
+      "title": "iOS 2.2.11 업데이트",
+      "body": "[크랙 업데이트 안내]\n\n- 소소한 버그를 개선했어요.\n\n감사합니다.",
+      "url": "https://apps.apple.com/kr/app/%ED%81%AC%EB%9E%99-%EB%82%B4%EA%B0%80-%EC%A3%BC%EC%9D%B8%EA%B3%B5%EC%9D%B8-%EC%9B%B9%EC%86%8C%EC%84%A4-ai-%EC%B1%84%ED%8C%85/id6740223370?uo=4",
+      "published_at": "2026-12-16",
+      "competitor_name": "크랙",
+      "fetched_at": "2026-12-17T00:03:40.515Z",
+      "fingerprint": "a8fb1ad15f78828e"
+    },
+    {
+      "competitor_id": "crack",
+      "source": "play_release",
+      "external_id": "v2.2.11",
+      "title": "Android 2.2.11 업데이트",
+      "body": "[크랙 업데이트 안내]\n\n- 소소한 버그를 개선했어요.\n\n감사합니다.",
+      "url": "https://play.google.com/store/apps/details?id=com.wrtn.character&hl=ko&gl=KR",
+      "published_at": "2026-12-14",
+      "competitor_name": "크랙",
+      "fetched_at": "2026-12-17T00:03:40.515Z",
+      "fingerprint": "cc04ba21efef6d65"
+    },
+    {
+      "competitor_id": "bagelchat",
+      "source": "play_release",
+      "external_id": "v1.0.16",
+      "title": "Android 1.0.16 업데이트",
+      "body": "앱에서도 밝은 화면과 음성 입력을 쓸 수 있어요\n\n• 라이트 테마\n화면 테마를 밝게 바꿀 수 있어요. 낮에도, 밝은 곳에서도 편하게 읽어보세요.\n\n• 음성 입력\n입력창에서 말로 메시지를 입력할 수 있어요. 손이 바쁠 때도 대화를 이어가 보세요.\n\n• 6개 언어 추가 지원\n프랑스어, 독일어, 태국어, 인도네시아어, 베트남어, 아랍어로도 베이글챗을 즐길 수 있어요.\n\n그 밖에 자잘한 오류를 고치고 안정성을 높였어요.",
+      "url": "https://play.google.com/store/apps/details?id=com.konrev.bagelchat&hl=ko&gl=KR",
+      "published_at": "2026-12-14",
+      "competitor_name": "베이글챗",
+      "fetched_at": "2026-12-17T00:03:40.515Z",
+      "fingerprint": "02f5b133fd1a7a15"
+    }
+  ],
+  "errors": []
+}
