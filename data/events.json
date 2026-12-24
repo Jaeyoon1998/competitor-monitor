@@ -766,6 +766,55 @@
         }
       ],
       "detected_on": "2026-12-17"
+    },
+    {
+      "id": "crack-2026-12-23-event-scene-feature",
+      "competitor_id": "crack",
+      "type": "update",
+      "title": "크랙 v2.2.13 — 스토리 '이벤트 설정' 기능 (영상·사운드 연출)",
+      "summary": "iOS·안드로이드 2.2.13에서 제작자가 스토리에 새로운 전개를 더할 수 있는 '이벤트 설정' 기능을 출시했다. 제작자가 준비한 특정 장면을 영상과 사운드로 연출해 몰입감을 높이는 기능으로, 크리에이터가 만드는 인터랙티브 스토리의 표현력을 키워 UGC 경쟁력을 강화하려는 움직임으로 읽힌다.",
+      "starts_on": "2026-12-23",
+      "ends_on": null,
+      "signals": [
+        "UGC 저작 도구 강화",
+        "영상·사운드 연출",
+        "인터랙티브 스토리"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "source": "appstore_release",
+          "url": "https://apps.apple.com/kr/app/%ED%81%AC%EB%9E%99-%EB%82%B4%EA%B0%80-%EC%A3%BC%EC%9D%B8%EA%B3%B5%EC%9D%B8-%EC%9B%B9%EC%86%8C%EC%84%A4-ai-%EC%B1%84%ED%8C%85/id6740223370?uo=4"
+        },
+        {
+          "source": "play_release",
+          "url": "https://play.google.com/store/apps/details?id=com.wrtn.character&hl=ko&gl=KR"
+        }
+      ],
+      "detected_on": "2026-12-24"
+    },
+    {
+      "id": "zeta-2026-12-24-christmas-teaser",
+      "competitor_id": "zeta",
+      "type": "event",
+      "title": "제타 크리스마스 시즌 이벤트 예고 (티저)",
+      "summary": "안드로이드 3.55.50 릴리스 노트에서 '이번 크리스마스에 뭔가 특별한 일'을 암시하는 티저만 내보냈다. 구체적 보상·기간·콘텐츠는 아직 공개되지 않았다. 연말 리텐션을 노린 시즌 이벤트를 준비 중이라는 정황 신호로, 실제 내용과 시작일은 추정이다.",
+      "starts_on": "2026-12-24",
+      "ends_on": null,
+      "signals": [
+        "크리스마스 시즌 이벤트",
+        "티저/예고",
+        "내용 미공개",
+        "추정"
+      ],
+      "confidence": "low",
+      "evidence": [
+        {
+          "source": "play_release",
+          "url": "https://play.google.com/store/apps/details?id=com.scatterlab.messenger&hl=ko&gl=KR"
+        }
+      ],
+      "detected_on": "2026-12-24"
     }
   ]
 }

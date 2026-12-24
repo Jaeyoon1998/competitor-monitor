@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-24",
+  "collected_at": "2026-12-24T00:03:38.939Z",
+  "items": [
+    {
+      "competitor_id": "zeta",
+      "source": "play_release",
+      "external_id": "v3.55.50",
+      "title": "Android 3.55.50 업데이트",
+      "body": "이번 크리스마스에는 왠지... 눈이 올 것 같아요... 제타에도 뭔가 특별한 일이 있지 않을까? 기대해 주십시오 *씨익*",
+      "url": "https://play.google.com/store/apps/details?id=com.scatterlab.messenger&hl=ko&gl=KR",
+      "published_at": "2026-12-23",
+      "competitor_name": "제타",
+      "fetched_at": "2026-12-24T00:03:38.939Z",
+      "fingerprint": "41ce1921389f2415"
+    },
+    {
+      "competitor_id": "crack",
+      "source": "appstore_release",
+      "external_id": "v2.2.13",
+      "title": "iOS 2.2.13 업데이트",
+      "body": "[크랙 업데이트 안내]\n\n스토리에 새로운 전개를 더하는 이벤트 설정 기능이 출시됐어요.\n\n제작자가 준비한 특별한 장면을 영상과 사운드로 더 생생하게 만나보세요.\n감사합니다.",
+      "url": "https://apps.apple.com/kr/app/%ED%81%AC%EB%9E%99-%EB%82%B4%EA%B0%80-%EC%A3%BC%EC%9D%B8%EA%B3%B5%EC%9D%B8-%EC%9B%B9%EC%86%8C%EC%84%A4-ai-%EC%B1%84%ED%8C%85/id6740223370?uo=4",
+      "published_at": "2026-12-23",
+      "competitor_name": "크랙",
+      "fetched_at": "2026-12-24T00:03:38.939Z",
+      "fingerprint": "d1560b086d9526f0"
+    },
+    {
+      "competitor_id": "crack",
+      "source": "play_release",
+      "external_id": "v2.2.13",
+      "title": "Android 2.2.13 업데이트",
+      "body": "[크랙 업데이트 안내]\n\n스토리에 새로운 전개를 더하는 이벤트 설정 기능이 출시됐어요.\n\n제작자가 준비한 특별한 장면을 영상과 사운드로 더 생생하게 만나보세요.\n\n감사합니다.",
+      "url": "https://play.google.com/store/apps/details?id=com.wrtn.character&hl=ko&gl=KR",
+      "published_at": "2026-12-23",
+      "competitor_name": "크랙",
+      "fetched_at": "2026-12-24T00:03:38.939Z",
+      "fingerprint": "65c4424e99db5b1d"
+    },
+    {
+      "competitor_id": "bagelchat",
+      "source": "appstore_iap",
+      "external_id": "iap:1b8a140fcff1",
+      "title": "인앱 상품 구성·가격 변경",
+      "body": "인앱 상품 구성이 바뀌었습니다.\n\n\n[현재 전체]\n- 크림 2,000개 — ₩4,400\n- 크림 14,000개 — ₩27,500\n- 크림 7,000개 — ₩13,800\n- 크림 8,000개 — ₩15,000\n- 크림 32,000개 — ₩62,000\n- 크림 8,000개 + 보너스 크림 8,000개 — ₩15,000\n- 크림 70,000개 — ₩135,000\n- 크림 24,000개 — ₩44,000\n- 크림 46,000개 — ₩83,000\n- 크림 14,000개 + 보너스 크림 14,000개 — ₩27,500",
+      "url": "https://apps.apple.com/kr/app/id6749137461",
+      "published_at": "2026-12-24",
+      "competitor_name": "베이글챗",
+      "fetched_at": "2026-12-24T00:03:38.939Z",
+      "fingerprint": "e26c08368b71f322"
+    },
+    {
+      "competitor_id": "pling",
+      "source": "appstore_iap",
+      "external_id": "iap:d373ef1e9b12",
+      "title": "인앱 상품 구성·가격 변경",
+      "body": "인앱 상품 구성이 바뀌었습니다.\n\n\n[현재 전체]\n- 25 플링 — ₩3,800\n- 25 플링 — ₩3,000\n- 50 플링 — ₩7,500\n- 25 플링 — ₩3,600\n- 150 플링 — ₩22,500\n- 50 플링 — ₩6,000\n- 100 플링 — ₩15,000\n- 50 플링 — ₩7,200\n- 100 플링 — ₩12,000\n- 100 플링 — ₩14,400",
+      "url": "https://apps.apple.com/kr/app/id1497832962",
+      "published_at": "2026-12-24",
+      "competitor_name": "플링",
+      "fetched_at": "2026-12-24T00:03:38.939Z",
+      "fingerprint": "bd3d73dae9e3ad25"
+    }
+  ],
+  "errors": []
+}
