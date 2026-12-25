@@ -815,6 +815,52 @@
         }
       ],
       "detected_on": "2026-12-24"
+    },
+    {
+      "id": "crack-2026-12-25-christmas-santa-pack",
+      "competitor_id": "crack",
+      "type": "promo",
+      "title": "크랙 크리스마스 산타팩 ₩126,000 등장 (₩5,900 프로모션 상품 교체)",
+      "summary": "App Store 노출 상위 인앱 상품에서 '크리스마스 산타팩 — ₩126,000'이 새로 올라오고 기존 '프로모션 상품 — ₩5,900'이 빠졌다. 최고가 번들(크래커 90000+10000개)과 동일한 ₩126,000 가격대로, 연말 시즌 고액 결제를 겨냥한 크리스마스 한정 패키지로 보인다. 상품 추가·삭제 자체는 수집 diff로 확정, 판매 기간은 공지되지 않아 종료일 미상.",
+      "starts_on": "2026-12-25",
+      "ends_on": null,
+      "signals": [
+        "크리스마스 한정",
+        "고가 번들 ₩126,000",
+        "시즌 프로모션",
+        "종료일 미상"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source": "appstore_iap",
+          "url": "https://apps.apple.com/kr/app/id6740223370"
+        }
+      ],
+      "detected_on": "2026-12-25"
+    },
+    {
+      "id": "pling-2026-12-22-v360-home-redesign",
+      "competitor_id": "pling",
+      "type": "update",
+      "title": "플링 Android 3.6.0 — 메인 화면 개편·콘텐츠 탐색 개선",
+      "summary": "안드로이드 3.6.0 업데이트로 메인 화면을 콘텐츠 분류 중심으로 개편하고 작품 탐색 경험을 개선했다. 신규 과금 요소보다는 발견성(디스커버리) UX 개선에 가까워, 작품이 쌓인 뒤 탐색 단계 이탈을 줄이려는 움직임으로 읽힌다.",
+      "starts_on": "2026-12-22",
+      "ends_on": null,
+      "signals": [
+        "메인 화면 개편",
+        "콘텐츠 탐색 개선",
+        "디스커버리 UX",
+        "v3.6.0"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "source": "play_release",
+          "url": "https://play.google.com/store/apps/details?id=com.plingcast.app&hl=ko&gl=KR"
+        }
+      ],
+      "detected_on": "2026-12-25"
     }
   ]
 }

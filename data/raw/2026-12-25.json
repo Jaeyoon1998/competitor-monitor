@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-25",
+  "collected_at": "2026-12-25T00:03:32.961Z",
+  "items": [
+    {
+      "competitor_id": "crack",
+      "source": "appstore_iap",
+      "external_id": "iap:7f813a8f63cf",
+      "title": "인앱 상품 구성·가격 변경",
+      "body": "인앱 상품 구성이 바뀌었습니다.\n\n[추가]\n- 크리스마스 산타팩 — ₩126,000\n[삭제]\n- 프로모션 상품 — ₩5,900\n\n[현재 전체]\n- 크래커 2000개 — ₩2,800\n- 크래커 4900+100개 — ₩6,900\n- 크래커 9600+400개 — ₩13,500\n- 크래커 28000+2000개 — ₩39,000\n- 크래커 90000+10000개 — ₩126,000\n- 크래커 9600+400개 — ₩9,900\n- 크래커 46000+4000개 — ₩64,000\n- 크리스마스 산타팩 — ₩126,000\n- 캔디팩 정가 — ₩99,000\n- 크래커 12000+1000개 — ₩13,500",
+      "url": "https://apps.apple.com/kr/app/id6740223370",
+      "published_at": "2026-12-25",
+      "competitor_name": "크랙",
+      "fetched_at": "2026-12-25T00:03:32.961Z",
+      "fingerprint": "d74845c84f2106eb"
+    },
+    {
+      "competitor_id": "bagelchat",
+      "source": "appstore_iap",
+      "external_id": "iap:b842c0c9e914",
+      "title": "인앱 상품 구성·가격 변경",
+      "body": "인앱 상품 구성이 바뀌었습니다.\n\n\n[현재 전체]\n- 크림 2,000개 — ₩4,400\n- 크림 14,000개 — ₩27,500\n- 크림 7,000개 — ₩13,800\n- 크림 8,000개 — ₩15,000\n- 크림 8,000개 + 보너스 크림 8,000개 — ₩15,000\n- 크림 32,000개 — ₩62,000\n- 크림 70,000개 — ₩135,000\n- 크림 46,000개 — ₩83,000\n- 크림 24,000개 — ₩44,000\n- 크림 14,000개 + 보너스 크림 14,000개 — ₩27,500",
+      "url": "https://apps.apple.com/kr/app/id6749137461",
+      "published_at": "2026-12-25",
+      "competitor_name": "베이글챗",
+      "fetched_at": "2026-12-25T00:03:32.961Z",
+      "fingerprint": "52b99f2d957bd822"
+    },
+    {
+      "competitor_id": "pling",
+      "source": "appstore_iap",
+      "external_id": "iap:e953f1ac2743",
+      "title": "인앱 상품 구성·가격 변경",
+      "body": "인앱 상품 구성이 바뀌었습니다.\n\n\n[현재 전체]\n- 25 플링 — ₩3,800\n- 25 플링 — ₩3,000\n- 50 플링 — ₩7,500\n- 25 플링 — ₩3,600\n- 150 플링 — ₩22,500\n- 100 플링 — ₩15,000\n- 50 플링 — ₩6,000\n- 50 플링 — ₩7,200\n- 100 플링 — ₩12,000\n- 100 플링 — ₩14,400",
+      "url": "https://apps.apple.com/kr/app/id1497832962",
+      "published_at": "2026-12-25",
+      "competitor_name": "플링",
+      "fetched_at": "2026-12-25T00:03:32.961Z",
+      "fingerprint": "8c21ffb1b5988604"
+    },
+    {
+      "competitor_id": "pling",
+      "source": "play_release",
+      "external_id": "v3.6.0",
+      "title": "Android 3.6.0 업데이트",
+      "body": "열심히 준비한 새로운 버전이 찾아왔어요.\n더 새로워진 플링을 만나보세요!\n\n[새로운 기능]\n· 메인 화면 개편 : 더욱 직관적인 콘텐츠 분류로 내 취향에 맞는 작품을 쉽고 빠르게 만나보세요.\n· 콘텐츠 탐색 개선 : 작품마다의 매력과 즐거움을 발견할 수 있도록 개선했어요.\n\n멈추지 않는 업데이트, 가장 로맨틱한 플레이, 플링.",
+      "url": "https://play.google.com/store/apps/details?id=com.plingcast.app&hl=ko&gl=KR",
+      "published_at": "2026-12-22",
+      "competitor_name": "플링",
+      "fetched_at": "2026-12-25T00:03:32.961Z",
+      "fingerprint": "3c3cdd465adb6e28"
+    },
+    {
+      "competitor_id": "loveydovey",
+      "source": "appstore_iap",
+      "external_id": "iap:f0bb484cae49",
+      "title": "인앱 상품 구성·가격 변경",
+      "body": "인앱 상품 구성이 바뀌었습니다.\n\n\n[현재 전체]\n- 3,300원어치 잼 — ₩3,300\n- 3,300원어치 잼 — ₩3,300\n- 5,500원 어치 잼 — ₩5,500\n- 9,900원 어치 잼 — ₩9,900\n- 6,600원 어치 잼 — ₩6,600\n- 5,500원 어치 잼 — ₩5,500\n- 9,900원 어치 잼 — ₩9,900\n- 12,900원 어치 잼 — ₩12,900\n- 12,900원 어치 잼 — ₩12,900\n- 17,000원 어치 잼 — ₩17,000",
+      "url": "https://apps.apple.com/kr/app/id6468766519",
+      "published_at": "2026-12-25",
+      "competitor_name": "러비더비",
+      "fetched_at": "2026-12-25T00:03:32.961Z",
+      "fingerprint": "a42c18c97b49e184"
+    }
+  ],
+  "errors": []
+}
